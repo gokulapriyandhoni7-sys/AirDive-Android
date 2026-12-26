@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirDive</string>
+    <string name="accessibility_service_label">AirDive Screen Copilot</string>
+    <string name="accessibility_service_description">Lets AirDive read screen layout, capture on-demand screenshots, draw click-through guidance overlays, and perform user-approved taps, swipes, and typing.</string>
+</resources>
